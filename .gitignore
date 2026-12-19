@@ -1,0 +1,29 @@
+﻿# Fichiers sensibles
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+
+# Dépendances
+/backend/vendor/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Fichiers générés par Laravel
+/backend/storage/*.key
+/backend/storage/logs/*.log
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Fichiers de configuration des assistants de développement
+/backend/.claude/
+/backend/.mcp.json
+/backend/AGENTS.md
+/backend/CLAUDE.md
+/backend/boost.json
